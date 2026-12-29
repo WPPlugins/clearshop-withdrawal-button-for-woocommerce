@@ -1,0 +1,13 @@
+.cseuc-footer{padding:1em;text-align:center}
+.cseuc-footer a,.cseuc-order a{text-decoration:underline}
+.cseuc-box{max-width:40rem;margin-inline:auto}
+.cseuc-box label{display:block;font-weight:600;margin-bottom:.3em}
+.cseuc-box input:not([type=hidden]),.cseuc-box textarea{width:100%;box-sizing:border-box;padding:.6em;font:inherit;border:1px solid currentColor;border-radius:4px;background:#fff;color:#111}
+.cseuc-box blockquote{margin:1em 0;padding:1em;border-inline-start:4px solid currentColor;overflow-wrap:anywhere}
+.cseuc-errors{padding:1em 1em 1em 2em;border:2px solid #b32d2e;border-radius:4px}
+.cseuc-hp{position:absolute!important;inset-inline-start:-9999px;height:1px;overflow:hidden}
+.cseuc-actions{display:flex;gap:1em;align-items:center;flex-wrap:wrap}
+.cseuc-back{background:none;border:0;padding:.5em;font:inherit;color:inherit;text-decoration:underline;cursor:pointer}
+.cseuc-guarantee{margin:1em 0}
+.cseuc-guarantee img{max-width:min(100%,22rem);height:auto;border:1px solid #ccc}
+.cseuc-lowest{display:block;font-size:.85em;font-weight:400}
