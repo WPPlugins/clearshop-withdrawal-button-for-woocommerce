@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       ClearShop Withdrawal Button for WooCommerce
  * Description:       Adds the EU withdrawal button, the legal guarantee notice and the 30-day lowest price to your WooCommerce store.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Requires Plugins:  woocommerce
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'CSEUC_VERSION', '1.0.0' );
+define( 'CSEUC_VERSION', '1.0.1' );
 define( 'CSEUC_FILE', __FILE__ );
 define( 'CSEUC_DIR', plugin_dir_path( __FILE__ ) );
 

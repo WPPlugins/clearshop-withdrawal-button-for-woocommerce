@@ -4,7 +4,7 @@ Tags: withdrawal button, widerrufsbutton, omnibus, lowest price, legal guarantee
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -44,6 +44,10 @@ When you announce a price reduction, you must show the lowest price of the 30 da
 * No external services and no tracking. All data stays in your store
 * Supports the WordPress tools to export and erase personal data
 * Templates can be changed in your theme
+
+= Pro =
+
+The free plugin is complete. The separate plugin [ClearShop Withdrawal Button Pro](https://checkout.freemius.com/plugin/51653/plan/91681/) adds item selection for partial withdrawals, an own order status, deadline reminders, CSV export, product safety details (GPSR) and the GARAN label.
 
 This plugin gives you technical tools. It does not make a store compliant by itself and is not legal advice. National rules can differ, so ask a lawyer when you are not sure.
 
@@ -95,6 +99,9 @@ Turn off the link at the bottom and place `[cseuc_withdrawal_link]` in your foot
 6. Settings
 
 == Changelog ==
+
+= 1.0.1 =
+* Added a tab with information about the separate Pro plugin.
 
 = 1.0.0 =
 * First version.

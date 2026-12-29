@@ -66,6 +66,25 @@ class CSEUC_Admin {
 		}
 	}
 
+	/** What the separate Pro plugin adds. Shown only in its own tab. */
+	private static function pro() {
+		$items = array(
+			__( 'Customers can tick single products and quantities, for a partial withdrawal', 'clearshop-withdrawal-button-for-woocommerce' ),
+			__( 'Own order status "Withdrawal requested"', 'clearshop-withdrawal-button-for-woocommerce' ),
+			__( 'Email reminder before the 14 days end', 'clearshop-withdrawal-button-for-woocommerce' ),
+			__( 'Download all withdrawals as a CSV file', 'clearshop-withdrawal-button-for-woocommerce' ),
+			__( 'Product safety details (GPSR) for the whole store or for single products', 'clearshop-withdrawal-button-for-woocommerce' ),
+			__( 'GARAN durability label on product pages', 'clearshop-withdrawal-button-for-woocommerce' ),
+		);
+		echo '<h2>' . esc_html__( 'ClearShop Withdrawal Button Pro', 'clearshop-withdrawal-button-for-woocommerce' ) . '</h2>';
+		echo '<p>' . esc_html__( 'Everything in this free plugin stays free and complete. Pro is a separate plugin for stores that want less manual work:', 'clearshop-withdrawal-button-for-woocommerce' ) . '</p><ul class="ul-disc">';
+		foreach ( $items as $item ) {
+			echo '<li>' . esc_html( $item ) . '</li>';
+		}
+		echo '</ul><p><a class="button button-primary" href="' . esc_url( 'https://checkout.freemius.com/plugin/51653/plan/91681/' ) . '" target="_blank" rel="noopener">' . esc_html__( 'Get Pro', 'clearshop-withdrawal-button-for-woocommerce' ) . '</a></p>';
+		echo '<p class="description">' . esc_html__( 'Yearly license for one store, with a 14-day money-back guarantee. Payment is handled by Freemius on its own page.', 'clearshop-withdrawal-button-for-woocommerce' ) . '</p>';
+	}
+
 	/** Page with tabs. */
 	public static function page() {
 		$tabs = apply_filters(
@@ -75,6 +94,9 @@ class CSEUC_Admin {
 				'settings' => __( 'Settings', 'clearshop-withdrawal-button-for-woocommerce' ),
 			)
 		);
+		if ( ! defined( 'CSEUP_FILE' ) ) {
+			$tabs['pro'] = __( 'Pro', 'clearshop-withdrawal-button-for-woocommerce' );
+		}
 		$tab  = isset( $_GET['tab'] ) ? sanitize_key( wp_unslash( $_GET['tab'] ) ) : 'list'; // phpcs:ignore WordPress.Security.NonceVerification -- Only chooses a tab.
 		$tab  = isset( $tabs[ $tab ] ) ? $tab : 'list';
 		echo '<div class="wrap"><h1>' . esc_html__( 'EU Shop Tools', 'clearshop-withdrawal-button-for-woocommerce' ) . '</h1><nav class="nav-tab-wrapper">';
@@ -89,6 +111,8 @@ class CSEUC_Admin {
 			self::settings();
 		} elseif ( 'list' === $tab ) {
 			self::table();
+		} elseif ( 'pro' === $tab ) {
+			self::pro();
 		} else {
 			do_action( 'cseuc_admin_tab_' . $tab );
 		}
